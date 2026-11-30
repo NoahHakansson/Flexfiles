@@ -233,6 +233,10 @@ if.app-id = 'com.vorssaint.utils'
 if.window-title-regex-substring = '^Vorssaint Settings$'
 run = 'layout floating'
 
+[[on-window-detected]]
+if.app-id = 'com.hegenberg.BetterTouchTool'
+run = 'layout floating'
+
 # Gaps between windows (inner-*) and between monitor edges (outer-*).
 # Possible values:
 # - Constant:     gaps.outer.top = 8
