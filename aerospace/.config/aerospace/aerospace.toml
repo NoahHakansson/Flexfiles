@@ -131,7 +131,6 @@ run = "move-node-to-workspace X"
 [[on-window-detected]]
 if.app-id = 'com.pauldavis.crest'
 run = [
-    'layout floating',
     'exec-and-forget source ~/.config/aerospace/crest-window-detected.sh && aerospace eval "move-node-to-workspace A && layout tiling"',
 ]
 
