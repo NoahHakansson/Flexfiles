@@ -76,6 +76,10 @@ run = "move-node-to-workspace C"
 
 [[on-window-detected]]
 if.app-id = 'com.openai.codex'
+run = "move-node-to-workspace 1"
+
+[[on-window-detected]]
+if.app-id = 'com.t3tools.t3code'
 run = "move-node-to-workspace X"
 
 [[on-window-detected]]
@@ -121,6 +125,10 @@ run = "move-node-to-workspace M"
 [[on-window-detected]]
 if.app-id = 'com.nousresearch.hermes'
 run = "move-node-to-workspace X"
+
+[[on-window-detected]]
+if.app-id = 'org.godotengine.godot'
+run = "move-node-to-workspace 2"
 
 # Crest's browser windows and Quick Windows share an app id, so every Crest
 # window floats where it opens and crest-window-detected.sh then picks out the
@@ -201,6 +209,10 @@ run = 'layout floating'
 
 [[on-window-detected]]
 if.app-id = 'com.typewhisper.mac'
+run = 'layout floating'
+
+[[on-window-detected]]
+if.app-id = 'com.superduper.superwhisper'
 run = 'layout floating'
 
 [[on-window-detected]]
